@@ -34,6 +34,7 @@ L'objectif est de fournir un environnement réaliste permettant :
 
 ## Table des matières
 
+- [Aperçu de l'interface](#aperçu-de-linterface)
 1. [Contexte métier](#1-contexte-métier)
 2. [Objectifs et périmètre](#2-objectifs-et-périmètre)
 3. [Architecture](#3-architecture)
@@ -51,6 +52,24 @@ L'objectif est de fournir un environnement réaliste permettant :
 15. [Conventions](#15-conventions)
 16. [Feuille de route](#16-feuille-de-route)
 17. [Contribution](#17-contribution)
+
+---
+
+## Aperçu de l'interface
+
+> Aperçus vectoriels générés automatiquement à partir des données réelles de l’API locale (`Standard · 2 500 expéditions`, graine `42`).
+
+### Mode clair — Aperçu & KPI (Gold)
+
+![Aperçu KPI Gold en mode clair](docs/screenshots/dashboard-light.svg)
+
+### Mode sombre — Répartition et performance par pays
+
+![Aperçu KPI Gold en mode sombre](docs/screenshots/dashboard-dark.svg)
+
+### Pipeline Bronze → Silver → Gold & Contrôles de qualité
+
+![Onglet Pipeline et Tests](docs/screenshots/pipeline-tests.svg)
 
 ---
 

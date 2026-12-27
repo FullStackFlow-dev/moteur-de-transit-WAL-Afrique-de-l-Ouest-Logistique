@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="740" viewBox="0 0 1280 740" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+      <rect width="1280" height="740" fill="#f8fafc"/>
+      
+      <rect x="0" y="0" width="1280" height="117" fill="#ffffff"/>
+      <line x1="0" y1="117" x2="1280" y2="117" stroke="#e2e8f0" stroke-width="1"/>
+      <rect x="40" y="20" width="42" height="42" rx="11" fill="#0f766e"/>
+      <path d="M51 35h13v11H51zM64 38h5l3 3v5h-8zM54 48a2.2 2.2 0 1 0 0 .01M67 48a2.2 2.2 0 1 0 0 .01" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="95" y="39" font-size="17" font-weight="700" fill="#0f172a">Moteur de transit WAL - Afrique de l&apos;Ouest - Logistique</text>
+      <text x="95" y="57" font-size="12" fill="#64748b">Pipeline analytique Bronze / Silver / Gold · 10 pays d&apos;Afrique de l&apos;Ouest</text>
+      <rect x="820" y="27" width="192" height="28" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+      <text x="916" y="45" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#334155">DEV · LOGISTICS_DEV</text>
+      <rect x="1022" y="27" width="94" height="28" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+      <text x="1069" y="45" text-anchor="middle" font-size="12" font-weight="500" fill="#334155">☾ Sombre</text>
+      <rect x="1126" y="27" width="114" height="28" rx="8" fill="#0f766e"/>
+      <text x="1183" y="45" text-anchor="middle" font-size="12" font-weight="600" fill="#ffffff">↻ Actualiser</text>
+      <text x="52" y="102" font-size="12.5" font-weight="600" fill="#475569">Aperçu &amp; KPI (Gold)</text><text x="220.8" y="102" font-size="12.5" font-weight="600" fill="#115e59">Pipeline &amp; Tests</text><rect x="208.8" y="114" width="139.2" height="2.5" fill="#0f766e"/><text x="368" y="102" font-size="12.5" font-weight="600" fill="#475569">Explorateur de données</text><text x="558.4" y="102" font-size="12.5" font-weight="600" fill="#475569">SQL &amp; Documentation</text>
+    
+      <rect x="40" y="142" width="1200" height="74" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+      <text x="64" y="172" font-size="14" font-weight="700" fill="#0f172a">Exécution du pipeline Bronze → Silver → Gold</text>
+      <text x="64" y="191" font-size="11.5" fill="#64748b">Entrepôt analytique en mémoire · graine déterministe et contrôle qualité intégré</text>
+      <rect x="812" y="160" width="176" height="36" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+      <text x="826" y="182" font-size="12" fill="#0f172a">Standard (2 500 exp.)</text>
+      <rect x="998" y="160" width="84" height="36" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+      <text x="1040" y="182" text-anchor="middle" font-size="12" fill="#0f172a">Seed: 42</text>
+      <rect x="1092" y="160" width="126" height="36" rx="8" fill="#0f766e"/>
+      <text x="1155" y="182" text-anchor="middle" font-size="12" font-weight="600" fill="#ffffff">▶ Tout exécuter</text>
+      
+        <rect x="40" y="232" width="384" height="246" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+        <text x="62" y="260" font-size="14" font-weight="700" fill="#0f172a">1. Bronze</text>
+        <text x="62" y="276" font-size="11.5" fill="#64748b">Ingestion brute synthétique</text>
+        <line x1="62" y1="286" x2="402" y2="286" stroke="#f1f5f9"/>
+        
+        <text x="62" y="302" font-family="ui-monospace, monospace" font-size="11.5" fill="#475569">chauffeurs</text>
+        <text x="402" y="302" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">250</text>
+      
+        <text x="62" y="322" font-family="ui-monospace, monospace" font-size="11.5" fill="#475569">vehicules</text>
+        <text x="402" y="322" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">200</text>
+      
+        <text x="62" y="342" font-family="ui-monospace, monospace" font-size="11.5" fill="#475569">entrepots</text>
+        <text x="402" y="342" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">60</text>
+      
+        <text x="62" y="362" font-family="ui-monospace, monospace" font-size="11.5" fill="#475569">expeditions</text>
+        <text x="402" y="362" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">2 500</text>
+      
+        <text x="62" y="382" font-family="ui-monospace, monospace" font-size="11.5" fill="#475569">livraisons</text>
+        <text x="402" y="382" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">2 500</text>
+      
+        <rect x="62" y="432" width="340" height="32" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+        <text x="232" y="452" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">Générer Bronze</text>
+      
+        <rect x="448" y="232" width="384" height="246" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+        <text x="470" y="260" font-size="14" font-weight="700" fill="#0f172a">2. Silver</text>
+        <text x="470" y="276" font-size="11.5" fill="#64748b">Nettoyage, typage, dédoublonnage</text>
+        <line x1="470" y1="286" x2="810" y2="286" stroke="#f1f5f9"/>
+        
+        <text x="470" y="302" font-family="ui-monospace, monospace" font-size="11.5" fill="#475569">chauffeurs</text>
+        <text x="810" y="302" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">250</text>
+      
+        <text x="470" y="322" font-family="ui-monospace, monospace" font-size="11.5" fill="#475569">vehicules</text>
+        <text x="810" y="322" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">200</text>
+      
+        <text x="470" y="342" font-family="ui-monospace, monospace" font-size="11.5" fill="#475569">entrepots</text>
+        <text x="810" y="342" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">60</text>
+      
+        <text x="470" y="362" font-family="ui-monospace, monospace" font-size="11.5" fill="#475569">expeditions</text>
+        <text x="810" y="362" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">2 500</text>
+      
+        <text x="470" y="382" font-family="ui-monospace, monospace" font-size="11.5" fill="#475569">livraisons</text>
+        <text x="810" y="382" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">2 500</text>
+      
+        <rect x="470" y="432" width="340" height="32" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+        <text x="640" y="452" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">Transformer Silver</text>
+      
+        <rect x="856" y="232" width="384" height="246" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+        <text x="878" y="260" font-size="14" font-weight="700" fill="#0f172a">3. Gold</text>
+        <text x="878" y="276" font-size="11.5" fill="#64748b">Modèle en étoile &amp; KPI</text>
+        <line x1="878" y1="286" x2="1218" y2="286" stroke="#f1f5f9"/>
+        
+        <text x="878" y="302" font-family="ui-monospace, monospace" font-size="11.5" fill="#475569">dim_pays</text>
+        <text x="1218" y="302" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">10</text>
+      
+        <text x="878" y="322" font-family="ui-monospace, monospace" font-size="11.5" fill="#475569">dim_date</text>
+        <text x="1218" y="322" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">1 341</text>
+      
+        <text x="878" y="342" font-family="ui-monospace, monospace" font-size="11.5" fill="#475569">dim_chauffeur</text>
+        <text x="1218" y="342" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">250</text>
+      
+        <text x="878" y="362" font-family="ui-monospace, monospace" font-size="11.5" fill="#475569">dim_vehicule</text>
+        <text x="1218" y="362" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">200</text>
+      
+        <text x="878" y="382" font-family="ui-monospace, monospace" font-size="11.5" fill="#475569">dim_entrepot</text>
+        <text x="1218" y="382" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">60</text>
+      
+        <text x="878" y="402" font-family="ui-monospace, monospace" font-size="11.5" fill="#475569">fact_expedition</text>
+        <text x="1218" y="402" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">2 500</text>
+      
+        <text x="878" y="422" font-family="ui-monospace, monospace" font-size="11.5" fill="#475569">fact_livraison</text>
+        <text x="1218" y="422" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">2 500</text>
+      
+        <rect x="878" y="432" width="340" height="32" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+        <text x="1048" y="452" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">Construire Gold</text>
+      
+      <rect x="40" y="498" width="384" height="222" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+      <text x="64" y="528" font-size="14" font-weight="700" fill="#0f172a">Configuration Snowflake (simulée)</text>
+      <text x="64" y="546" font-size="11.5" fill="#64748b">Profils APP_ENV : local, dev, prod</text>
+      <rect x="64" y="562" width="104" height="28" rx="7" fill="#ffffff" stroke="#cbd5e1"/>
+      <text x="116" y="580" text-anchor="middle" font-size="11.5" font-weight="600" fill="#334155">LOCAL</text>
+      <rect x="180" y="562" width="104" height="28" rx="7" fill="#0f766e"/>
+      <text x="232" y="580" text-anchor="middle" font-size="11.5" font-weight="600" fill="#ffffff">DEV</text>
+      <rect x="296" y="562" width="104" height="28" rx="7" fill="#ffffff" stroke="#cbd5e1"/>
+      <text x="348" y="580" text-anchor="middle" font-size="11.5" font-weight="600" fill="#334155">PROD</text>
+      <text x="64" y="618" font-size="11.5" fill="#64748b">Base cible</text><text x="400" y="618" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600" fill="#0f172a">LOGISTICS_DEV</text>
+      <text x="64" y="642" font-size="11.5" fill="#64748b">Warehouse</text><text x="400" y="642" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600" fill="#0f172a">WH_LOGISTICS_DEV_ETL</text>
+      <text x="64" y="666" font-size="11.5" fill="#64748b">Rôle</text><text x="400" y="666" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" fill="#334155">ROLE_LOGISTICS_ENGINEER</text>
+      <text x="64" y="690" font-size="11.5" fill="#64748b">Schémas</text><text x="400" y="690" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" fill="#334155">BRONZE / SILVER / GOLD</text>
+      <rect x="448" y="498" width="792" height="222" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+      <text x="476" y="528" font-size="14" font-weight="700" fill="#0f172a">Contrôles de qualité automatisés</text>
+      <text x="1214" y="528" text-anchor="end" font-size="12.5" font-weight="700" fill="#0f766e">12/12 réussis</text>
+      <text x="476" y="546" font-size="11.5" fill="#64748b">Validation Bronze, Silver, Gold et intégrité référentielle</text>
+      <line x1="476" y1="558" x2="1214" y2="558" stroke="#f1f5f9"/>
+      
+        <circle cx="484" cy="580" r="6.5" fill="#0f766e"/>
+        <path d="M481 580l2 2 4-4" stroke="#ffffff" stroke-width="1.5" fill="none"/>
+        <text x="498" y="584" font-size="11.5" font-weight="500" fill="#0f172a">[BRONZE] Unicité des clés primaires chauffeurs</text>
+        <text x="1214" y="584" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#475569">250</text>
+      
+        <circle cx="484" cy="602" r="6.5" fill="#0f766e"/>
+        <path d="M481 602l2 2 4-4" stroke="#ffffff" stroke-width="1.5" fill="none"/>
+        <text x="498" y="606" font-size="11.5" font-weight="500" fill="#0f172a">[BRONZE] Intégrité référentielle véhicules → chauffeurs</text>
+        <text x="1214" y="606" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#475569">0 orphelin</text>
+      
+        <circle cx="484" cy="624" r="6.5" fill="#0f766e"/>
+        <path d="M481 624l2 2 4-4" stroke="#ffffff" stroke-width="1.5" fill="none"/>
+        <text x="498" y="628" font-size="11.5" font-weight="500" fill="#0f172a">[BRONZE] Cohérence référentielle &amp; dates expéditions</text>
+        <text x="1214" y="628" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#475569">100% valides</text>
+      
+        <circle cx="484" cy="646" r="6.5" fill="#0f766e"/>
+        <path d="M481 646l2 2 4-4" stroke="#ffffff" stroke-width="1.5" fill="none"/>
+        <text x="498" y="650" font-size="11.5" font-weight="500" fill="#0f172a">[SILVER] Réconciliation volumétrique Bronze → Silver</text>
+        <text x="1214" y="650" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#475569">2500</text>
+      
+        <circle cx="484" cy="668" r="6.5" fill="#0f766e"/>
+        <path d="M481 668l2 2 4-4" stroke="#ffffff" stroke-width="1.5" fill="none"/>
+        <text x="498" y="672" font-size="11.5" font-weight="500" fill="#0f172a">[SILVER] Validité des 10 pays d’Afrique de l’Ouest</text>
+        <text x="1214" y="672" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#475569">10 pays valides</text>
+      
+        <circle cx="484" cy="690" r="6.5" fill="#0f766e"/>
+        <path d="M481 690l2 2 4-4" stroke="#ffffff" stroke-width="1.5" fill="none"/>
+        <text x="498" y="694" font-size="11.5" font-weight="500" fill="#0f172a">[SILVER] Règles métier capacité / occupation entrepôts</text>
+        <text x="1214" y="694" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#475569">0–100%</text>
+      
+    </svg>
