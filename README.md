@@ -1,4 +1,4 @@
-# moteur-de-transit-WAL-Afrique-de-l-Ouest-Logistique
+# Moteur de transit WAL - Afrique_de_l'Ouest_Logistique
 
 ![Statut](https://img.shields.io/badge/statut-en%20d%C3%A9veloppement-orange)
 ![Plateforme](https://img.shields.io/badge/data%20warehouse-Snowflake-29B5E8)
