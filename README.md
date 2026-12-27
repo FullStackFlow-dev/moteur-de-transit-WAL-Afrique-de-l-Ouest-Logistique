@@ -1,14 +1,14 @@
-# MIRAH-BI West Africa Logistics Analytics
+# moteur-de-transit-WAL-Afrique-de-l-Ouest-Logistique
 
 ![Statut](https://img.shields.io/badge/statut-en%20d%C3%A9veloppement-orange)
 ![Plateforme](https://img.shields.io/badge/data%20warehouse-Snowflake-29B5E8)
 ![Architecture](https://img.shields.io/badge/architecture-Bronze%20%2F%20Silver%20%2F%20Gold-blue)
 ![Python](https://img.shields.io/badge/python-3.11%2B-3776AB)
 
-> Plateforme analytique logistique de bout en bout connecter à la plateforme **Snowflake**, couvrant 10 pays d'Afrique de l'Ouest et alimentant la plateforme **MIRAH-BI**.
+> Plateforme analytique logistique de bout en bout connectée à la plateforme **Snowflake**, couvrant 10 pays d'Afrique de l'Ouest et alimentant la plateforme BI.
 
 
-``` Projet MIRAH-BI développé dans le cadre de la plateforme MIRAH-BI.
+``` Projet développé dans le cadre de la plateforme analytique WAL Transit Engine.
 
 Ce projet a été proposé afin de permettre à l'équipe Data/BI de concevoir, tester et industrialiser des pipelines analytiques logistiques couvrant le Sénégal et plusieurs pays d'Afrique de l'Ouest.
 
@@ -20,14 +20,14 @@ L'objectif est de fournir un environnement réaliste permettant :
 - la mise en œuvre de Snowflake
 - les tests de qualité de données
 - la conception de tableaux de bord BI
-- la validation des architectures MIRAH-BI
+- la validation des architectures analytiques
 ```
 
 | | |
 |---|---|
-| **Projet parent** | MIRAH-BI |
+| **Projet parent** | WAL Transit Engine |
 | **Rôle de ce dépôt** | Source de données logistiques (ingestion, transformation, modélisation, KPI) |
-| **Responsable technique** | Database & Data Engineer, équipe MIRAH-BI |
+| **Responsable technique** | Database & Data Engineer, équipe Data/BI |
 | **Version du document** | 1.0 |
 
 ---
@@ -46,7 +46,7 @@ L'objectif est de fournir un environnement réaliste permettant :
 10. [Exécution du pipeline](#10-exécution-du-pipeline)
 11. [Qualité des données et tests](#11-qualité-des-données-et-tests)
 12. [Sécurité et gouvernance](#12-sécurité-et-gouvernance)
-13. [Intégration avec MIRAH-BI](#13-intégration-avec-mirah-bi)
+13. [Intégration avec la plateforme BI](#13-intégration-avec-la-plateforme-bi)
 14. [Observabilité](#14-observabilité)
 15. [Conventions](#15-conventions)
 16. [Feuille de route](#16-feuille-de-route)
@@ -81,7 +81,7 @@ Aujourd'hui, ces données sont dispersées et difficiles à consolider à l'éch
 2. Structurer les données en trois couches **Bronze, Silver, Gold**.
 3. Charger et modéliser les données dans **Snowflake**.
 4. Produire des **KPI logistiques** standardisés.
-5. Alimenter les **tableaux de bord MIRAH-BI** via une couche Gold documentée.
+5. Alimenter les **tableaux de bord BI** via une couche Gold documentée.
 
 ### Dans le périmètre
 
@@ -93,7 +93,7 @@ Aujourd'hui, ces données sont dispersées et difficiles à consolider à l'éch
 
 ### Hors périmètre
 
-- Conception des tableaux de bord (portée par MIRAH-BI)
+- Conception des tableaux de bord (portée par la couche BI)
 - Systèmes opérationnels sources (TMS, WMS)
 - Applications métier temps réel
 
@@ -106,7 +106,7 @@ flowchart LR
     A[Génération / sources<br/>chauffeurs, véhicules,<br/>entrepôts, expéditions,<br/>livraisons] --> B[(BRONZE<br/>données brutes)]
     B --> C[(SILVER<br/>nettoyées, typées,<br/>dédupliquées)]
     C --> D[(GOLD<br/>modèle dimensionnel<br/>et KPI)]
-    D --> E[MIRAH-BI<br/>tableaux de bord]
+    D --> E[Plateforme BI<br/>tableaux de bord]
 ```
 
 ### Rôle de chaque couche
@@ -115,7 +115,7 @@ flowchart LR
 |---|---|---|
 | **Bronze** | Données brutes, telles que reçues | Aucune transformation métier, conservation de l'historique, métadonnées d'ingestion (date, source, lot) |
 | **Silver** | Données nettoyées et conformées | Typage, normalisation (pays, dates, unités), dédoublonnage, règles de qualité appliquées |
-| **Gold** | Données prêtes pour l'analyse | Modèle en étoile, agrégats, KPI, optimisées pour la lecture par MIRAH-BI |
+| **Gold** | Données prêtes pour l'analyse | Modèle en étoile, agrégats, KPI, optimisées pour la lecture par la BI |
 
 ### Organisation Snowflake (proposée)
 
@@ -125,11 +125,11 @@ Base de données : LOGISTICS_<ENV>          (ex. LOGISTICS_DEV, LOGISTICS_PROD)
  ├── Schéma SILVER
  └── Schéma GOLD
 Warehouse       : WH_LOGISTICS_<ENV>_ETL   (chargement et transformation)
-                  WH_LOGISTICS_<ENV>_BI    (lecture par MIRAH-BI)
-Rôles           : ROLE_LOGISTICS_ENGINEER, ROLE_LOGISTICS_ANALYST, ROLE_MIRAH_BI_READER
+                  WH_LOGISTICS_<ENV>_BI    (lecture BI)
+Rôles           : ROLE_LOGISTICS_ENGINEER, ROLE_LOGISTICS_ANALYST, ROLE_BI_READER
 ```
 
-> Les noms ci-dessus sont une convention de départ. À aligner avec les standards Snowflake de MIRAH-BI avant mise en production.
+> Les noms ci-dessus sont une convention de départ. À aligner avec les standards Snowflake de la plateforme BI avant mise en production.
 
 ## 4. Modèle de données
 
@@ -212,7 +212,7 @@ west-africa-logistics-analytics/
 | Manipulation de données | pandas |
 | Configuration | YAML + variables d'environnement |
 | Tests | pytest |
-| Consommation | MIRAH-BI |
+| Consommation | Plateforme BI |
 
 ## 8. Démarrage rapide
 
@@ -253,7 +253,7 @@ Trois environnements sont définis dans `config/` :
 |---|---|
 | `local.yaml` | Développement sur poste, données locales |
 | `dev.yaml` | Intégration sur Snowflake (base de développement) |
-| `prod.yaml` | Production (consommée par MIRAH-BI) |
+| `prod.yaml` | Production (consommée par la plateforme BI) |
 
 L'environnement actif se sélectionne via la variable `APP_ENV`.
 
@@ -317,9 +317,9 @@ Les tests doivent passer avant toute fusion vers la branche principale.
 - **Traçabilité** : chaque enregistrement Bronze porte sa date d'ingestion et sa source.
 - **Environnements isolés** : la production n'est modifiable que via le processus de revue.
 
-## 13. Intégration avec MIRAH-BI
+## 13. Intégration avec la plateforme BI
 
-La couche **Gold** est le contrat d'interface avec MIRAH-BI.
+La couche **Gold** est le contrat d'interface avec la plateforme BI.
 
 | Élément | Engagement |
 |---|---|
@@ -327,7 +327,7 @@ La couche **Gold** est le contrat d'interface avec MIRAH-BI.
 | Accès BI | Rôle en lecture seule dédié, warehouse séparé |
 | Stabilité | Les tables et colonnes Gold ne changent pas sans préavis ni versionnement |
 | Documentation | Dictionnaire de données et définitions KPI dans `docs/` |
-| Fraîcheur | Fréquence de rafraîchissement à définir avec l'équipe MIRAH-BI |
+| Fraîcheur | Fréquence de rafraîchissement à définir avec l'équipe Data/BI |
 
 ## 14. Observabilité
 
@@ -353,7 +353,7 @@ La couche **Gold** est le contrat d'interface avec MIRAH-BI.
 - [ ] **Phase 2 : Bronze** : génération des données et chargement brut
 - [ ] **Phase 3 : Silver** : nettoyage, normalisation, règles de qualité
 - [ ] **Phase 4 : Gold** : modèle en étoile et KPI
-- [ ] **Phase 5 : Intégration** : raccordement et validation avec MIRAH-BI
+- [ ] **Phase 5 : Intégration** : raccordement et validation avec la plateforme BI
 - [ ] **Phase 6 : Industrialisation** : orchestration, CI/CD, monitoring
 
 ## 17. Contribution
